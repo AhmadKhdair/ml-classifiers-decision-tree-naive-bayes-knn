@@ -1,0 +1,15 @@
+Day,Actual,Decision Tree,Naive Bayes
+D1,No,No,No
+D2,No,No,No
+D3,Yes,Yes,Yes
+D4,Yes,No,No
+D5,Yes,Yes,Yes
+D6,No,Yes,Yes
+D7,Yes,Yes,Yes
+D8,No,No,No
+D9,Yes,Yes,Yes
+D10,Yes,Yes,Yes
+D11,Yes,No,No
+D12,Yes,Yes,Yes
+D13,Yes,Yes,Yes
+D14,No,No,No
